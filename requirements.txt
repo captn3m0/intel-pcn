@@ -13,7 +13,7 @@ charset-normalizer==3.5.3
     #   requests
 curl-cffi==0.17.1
     # via intel-pcn (pyproject.toml)
-idna==3.21
+idna==3.22
     # via
     #   intel-pcn (pyproject.toml)
     #   requests
